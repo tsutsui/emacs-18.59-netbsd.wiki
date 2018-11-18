@@ -41,6 +41,8 @@ On ubuntu on Windows WSL, you also need the following command to disable ASLR be
 % sudo sh -c "echo 0 > /proc/sys/kernel/randomize_va_space"
 ```
 
+See also a blog entry ["Emacs 18.59 on WSL ubuntu 18.04 LTS"](http://ch.nicovideo.jp/tsutsui/blomaga/ar1554908) for more details.
+
 ### ArchLinux
 
 ```
