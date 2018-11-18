@@ -45,7 +45,7 @@ On ubuntu on Windows WSL, you also need the following command to disable ASLR be
 
 ```
 % sudo pacman -Syu
-% sudo pacman -S git libx11
+% sudo pacman -S git base-devel libx11
 % git clone https://github.com/tsutsui/emacs-18.59-netbsd emacs-18.59
 % cd emacs-18.59
 % cp src/config.h-linux src/config.h
